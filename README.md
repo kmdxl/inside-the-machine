@@ -1,0 +1,91 @@
+# Inside the Machine
+
+**A computer hardware encyclopedia built with Laravel.**
+
+Inside the Machine explains the components that power a personal computer through a focused, image-led reference experience. The project is being developed as a seven-day university project and follows the PHP/Laravel concepts covered in the practical sessions.
+
+> Work in progress. The repository currently contains the project baseline and documentation; the Laravel application will be added in the next implementation stage.
+
+## Project goals
+
+- Present essential PC components in a clear, editorial-style catalog.
+- Provide a dedicated detail page for each component.
+- Store component content in MySQL and retrieve it through Laravel Eloquent.
+- Keep the implementation aligned with the course workflow: routes, controllers, Blade views, migrations, models, and database-backed detail pages.
+- Deliver a distinctive, responsive interface with smooth, purposeful motion.
+- Support both dark and light appearance modes, including a persistent user preference.
+
+## Initial content scope
+
+The first release covers eight component categories:
+
+1. CPU — Processor
+2. GPU — Graphics card
+3. RAM — Memory
+4. Motherboard
+5. Storage — SSD / HDD
+6. PSU — Power supply
+7. Cooling system
+8. PC case
+
+## Technology
+
+- PHP
+- Laravel 12
+- MySQL (or the compatible local database service supplied by XAMPP)
+- Laravel Migrations and Eloquent ORM
+- Blade, HTML, CSS, and lightweight JavaScript
+- Composer
+
+## Core experience
+
+- Home page introducing the encyclopedia.
+- Component catalog populated from the database.
+- Component detail page resolved by its database identifier.
+- About page.
+- Responsive navigation and footer.
+- Dark / light theme toggle with saved preference and system-theme detection on first visit.
+- Motion that respects the user's reduced-motion preference.
+
+## Visual direction
+
+**Industrial Editorial × Premium Technology**
+
+The visual identity is based on graphite and midnight surfaces, restrained electric-cyan accents, precise typography, generous spacing, technical labels, and high-quality component photography. The light theme uses an equally considered ivory and charcoal palette rather than simply inverting the dark theme.
+
+The design should avoid generic dashboard patterns, repetitive card grids, gratuitous gradients, excessive glass effects, and motion without a clear purpose.
+
+## Curriculum alignment
+
+| Course concept | Project application |
+|---|---|
+| PHP variables and arrays | Seed/content preparation and dynamic output |
+| HTML and CSS | Page structure, layout, responsive styling |
+| Composer | PHP dependency management |
+| Laravel routes | Home, catalog, detail, and about endpoints |
+| Controllers | Preparing component data for views |
+| Blade | Rendering catalog and detail pages |
+| MySQL | Persisting component records |
+| Migrations | Creating the components table |
+| Eloquent models | Retrieving component records |
+| Dynamic detail route | Loading one component by its identifier |
+
+## Delivery boundaries
+
+The seven-day release focuses on the catalog and detail experience. Authentication, payments, a full admin dashboard, advanced comparison tools, and external APIs are outside the initial scope unless the course brief later requires them.
+
+## Development status
+
+- [x] Repository created
+- [x] Project scope and initial architecture documented
+- [ ] Laravel application scaffold
+- [ ] Database migration and component model
+- [ ] Database seed data for the eight components
+- [ ] Routes and controllers
+- [ ] Blade pages
+- [ ] Visual system, responsive layout, and theme switch
+- [ ] Functional and presentation checks
+
+## Local development
+
+The application setup instructions will be added after the Laravel scaffold is committed. Do not commit local environment files such as `.env`, dependency folders such as `vendor/` or `node_modules/`, or generated secrets.
