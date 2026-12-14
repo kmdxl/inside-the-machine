@@ -4,7 +4,7 @@ return [
     'entries' => [
         'Central Processing Unit (CPU)' => [
             'title' => 'وحدة المعالجة المركزية (CPU)',
-            'category' => 'المعالجة',
+            'category' => 'المعالج',
             'specifications' => [
                 'Primary function' => ['label' => 'الوظيفة الأساسية', 'value' => 'تنفيذ التعليمات وتنسيق عمليات النظام'],
                 'Core count' => ['label' => 'عدد الأنوية', 'value' => 'عدد أنوية المعالجة الفعلية'],

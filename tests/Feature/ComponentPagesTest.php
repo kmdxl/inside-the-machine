@@ -99,6 +99,37 @@ class ComponentPagesTest extends TestCase
             ->assertDontSee('How it works');
     }
 
+    public function test_arabic_about_page_uses_localized_project_copy(): void
+    {
+        $this->withCookie('itm_locale', 'ar')
+            ->get(route('about'))
+            ->assertOk()
+            ->assertSee('عن هذا الدليل')
+            ->assertSee('الحاسوب حوارٌ بين مكوناته.')
+            ->assertSee('اشرح الوظيفة.');
+    }
+
+    public function test_arabic_specification_labels_are_available_for_all_eight_components(): void
+    {
+        $expectedLabels = [
+            1 => 'عدد الأنوية',
+            2 => 'ذاكرة الرسوميات',
+            3 => 'معدل نقل البيانات',
+            4 => 'مقبس المعالج',
+            5 => 'واجهة الاتصال',
+            6 => 'القدرة الاسمية',
+            7 => 'الأداء الحراري',
+            8 => 'المساحة المتاحة للبطاقة الرسومية',
+        ];
+
+        foreach ($expectedLabels as $componentId => $label) {
+            $this->withCookie('itm_locale', 'ar')
+                ->get(route('components.show', $componentId))
+                ->assertOk()
+                ->assertSee($label);
+        }
+    }
+
     public function test_language_switch_sets_a_one_year_preference_cookie_and_returns_to_current_page(): void
     {
         $this->post(route('language.update'), [

@@ -103,3 +103,13 @@ Motion should communicate hierarchy and state, not compete with content.
 - Tiny low-contrast labels.
 - Arbitrary icon usage or emoji as interface decoration.
 - Visual effects that slow rendering or harm readability.
+
+
+## Arabic and right-to-left presentation
+
+- Set the document language and direction from the active locale: English uses LTR and Arabic uses RTL.
+- Mirror directional layout elements where that improves reading order, including navigation, editorial columns, and detail panels.
+- Prefer CSS logical properties for new directional spacing and positioning.
+- Use Arabic-capable system font fallbacks and avoid applying negative tracking or Latin-style letter spacing to Arabic headings and labels.
+- Keep mixed-script technical values readable with direction-aware rendering; preserve standard hardware acronyms such as CPU, GPU, RAM, SSD, and PCIe.
+- Translate interface copy, component titles, categories, and specification labels/values. Do not leave the main user journey partially localized.
