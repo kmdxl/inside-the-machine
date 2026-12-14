@@ -33,10 +33,10 @@ One table, `components`, is sufficient for the approved initial scope.
 | id | big integer | primary key, auto increment | Stable record identifier |
 | title | string | required | Display name |
 | category | string | required | Component family, e.g. Processor |
-| summary | string | required | Short catalog description |
-| content | text | required | Full explanatory content |
+| summary | text | required | Short catalog description |
+| content | longText | required | Full explanatory content |
 | image_path | string | nullable | Local/public image path |
-| specifications | text | nullable | Readable technical specifications |
+| specifications | JSON | nullable | Structured technical specifications |
 | created_at | timestamp | nullable | Laravel creation timestamp |
 | updated_at | timestamp | nullable | Laravel update timestamp |
 

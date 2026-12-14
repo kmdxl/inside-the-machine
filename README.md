@@ -4,7 +4,7 @@
 
 Inside the Machine explains the components that power a personal computer through a focused, image-led reference experience. The project is being developed as a seven-day university project and follows the PHP/Laravel concepts covered in the practical sessions.
 
-> Work in progress. The repository currently contains the project baseline and documentation; the Laravel application will be added in the next implementation stage.
+> Work in progress. The Laravel application foundation, database schema, component model, seed data, controllers, and routes are now implemented. The user interface is currently under development.
 
 ## Project goals
 
@@ -78,10 +78,10 @@ The seven-day release focuses on the catalog and detail experience. Authenticati
 
 - [x] Repository created
 - [x] Project scope and initial architecture documented
-- [ ] Laravel application scaffold
-- [ ] Database migration and component model
-- [ ] Database seed data for the eight components
-- [ ] Routes and controllers
+- [x] Laravel application scaffold
+- [x] Database migration and component model
+- [x] Database seed data for the eight components
+- [x] Routes and controllers
 - [ ] Blade pages
 - [ ] Visual system, responsive layout, and theme switch
 - [ ] Functional and presentation checks
