@@ -12,7 +12,9 @@ class HomeController extends Controller
             ->limit(4)
             ->get();
 
-        return view('home', compact('featuredComponents'));
+        $componentCount = Component::count();
+
+        return view('home', compact('featuredComponents', 'componentCount'));
     }
 
     public function about()

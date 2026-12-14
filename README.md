@@ -4,7 +4,7 @@
 
 Inside the Machine explains the components that power a personal computer through a focused, image-led reference experience. The project is being developed as a seven-day university project and follows the PHP/Laravel concepts covered in the practical sessions.
 
-> Work in progress. The Laravel application foundation, database schema, component model, seed data, controllers, and routes are now implemented. The user interface is currently under development.
+> Work in progress. The Laravel foundation and first complete Blade interface are implemented. Local browser verification and final presentation checks remain in progress.
 
 ## Project goals
 
@@ -32,10 +32,10 @@ The first release covers eight component categories:
 
 - PHP
 - Laravel 12
-- MySQL (or the compatible local database service supplied by XAMPP)
+- MySQL / MariaDB (including the compatible local database service supplied by XAMPP)
 - Laravel Migrations and Eloquent ORM
 - Blade, HTML, CSS, and lightweight JavaScript
-- Composer
+- Vite
 
 ## Core experience
 
@@ -46,12 +46,15 @@ The first release covers eight component categories:
 - Responsive navigation and footer.
 - Dark / light theme toggle with saved preference and system-theme detection on first visit.
 - Motion that respects the user's reduced-motion preference.
+- English and Arabic component explanations.
 
 ## Visual direction
 
 **Industrial Editorial × Premium Technology**
 
-The visual identity is based on graphite and midnight surfaces, restrained electric-cyan accents, precise typography, generous spacing, technical labels, and high-quality component photography. The light theme uses an equally considered ivory and charcoal palette rather than simply inverting the dark theme.
+The visual identity is based on graphite and midnight surfaces, restrained electric-cyan accents, precise typography, generous spacing, and technical annotation. The light theme uses an equally considered ivory and charcoal palette rather than simply inverting the dark theme.
+
+The current interface uses original inline technical illustrations as local, dependency-free visual placeholders. Selected component photography can be introduced later as optimized local assets with suitable licensing.
 
 The design should avoid generic dashboard patterns, repetitive card grids, gratuitous gradients, excessive glass effects, and motion without a clear purpose.
 
@@ -82,10 +85,21 @@ The seven-day release focuses on the catalog and detail experience. Authenticati
 - [x] Database migration and component model
 - [x] Database seed data for the eight components
 - [x] Routes and controllers
-- [ ] Blade pages
-- [ ] Visual system, responsive layout, and theme switch
-- [ ] Functional and presentation checks
+- [x] Shared Blade layout and core pages
+- [x] Initial dark/light visual system and responsive layout
+- [ ] Local browser verification and presentation refinement
+- [ ] Final functional and accessibility review
 
 ## Local development
 
-The application setup instructions will be added after the Laravel scaffold is committed. Do not commit local environment files such as `.env`, dependency folders such as `vendor/` or `node_modules/`, or generated secrets.
+1. Copy `.env.example` to `.env`.
+2. Configure the local MySQL / MariaDB connection.
+3. Install PHP dependencies with `composer install`.
+4. Generate the local application key with `php artisan key:generate`.
+5. Run database migrations and seed the component entries with `php artisan migrate --seed`.
+6. Install frontend dependencies with `npm install`.
+7. Start Vite with `npm run dev`, then serve the application with `php artisan serve`.
+
+For automated tests, PHPUnit is configured to use an isolated in-memory SQLite database. The local development database is not used by the test suite.
+
+Do not commit local environment files such as `.env`, dependency folders such as `vendor/` or `node_modules/`, or generated secrets.

@@ -17,6 +17,21 @@ class ComponentController extends Controller
     {
         $component = Component::findOrFail($id);
 
-        return view('components.show', compact('component'));
+        $contentSections = preg_split(
+            '/\R{2,}(?=العربية(?:\R|$))/u',
+            trim($component->content),
+            2
+        );
+
+        $englishContent = preg_replace('/^ENGLISH\R*/u', '', $contentSections[0] ?? '');
+        $arabicContent = isset($contentSections[1])
+            ? preg_replace('/^العربية\R*/u', '', $contentSections[1])
+            : '';
+
+        return view('components.show', compact(
+            'component',
+            'englishContent',
+            'arabicContent'
+        ));
     }
 }
