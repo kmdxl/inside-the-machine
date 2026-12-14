@@ -6,6 +6,7 @@ return [
         'skip' => 'Skip to content',
     ],
     'nav' => [
+        'primary' => 'Primary navigation',
         'overview' => 'Overview',
         'components' => 'Components',
         'about' => 'About',

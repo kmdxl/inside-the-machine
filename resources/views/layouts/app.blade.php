@@ -50,7 +50,7 @@
                 <span></span>
             </button>
 
-            <nav class="site-nav" id="primary-navigation" data-site-nav aria-label="{{ __('ui.nav.overview') }}">
+            <nav class="site-nav" id="primary-navigation" data-site-nav aria-label="{{ __('ui.nav.primary') }}">
                 <a href="{{ route('home') }}" @class(['nav-link', 'is-active' => request()->routeIs('home')])>{{ __('ui.nav.overview') }}</a>
                 <a href="{{ route('components.index') }}" @class(['nav-link', 'is-active' => request()->routeIs('components.*')])>{{ __('ui.nav.components') }}</a>
                 <a href="{{ route('about') }}" @class(['nav-link', 'is-active' => request()->routeIs('about')])>{{ __('ui.nav.about') }}</a>
