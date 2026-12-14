@@ -1656,3 +1656,11 @@ html[dir="rtl"] .language-switch {
         left: auto;
     }
 }
+
+html[dir="rtl"] .hero-chip-label {
+    letter-spacing: normal;
+}
+
+html[dir="rtl"] .about-stamp small {
+    letter-spacing: normal;
+}
