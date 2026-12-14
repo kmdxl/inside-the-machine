@@ -45,7 +45,7 @@
                 </span>
             </a>
 
-            <button class="nav-toggle" type="button" data-nav-toggle aria-controls="primary-navigation" aria-expanded="false" aria-label="{{ __('ui.nav.open') }}">
+            <button class="nav-toggle" type="button" data-nav-toggle aria-controls="primary-navigation" aria-expanded="false" aria-label="{{ __('ui.nav.open') }}" data-label-open="{{ __('ui.nav.open') }}" data-label-close="{{ __('ui.nav.close') }}">
                 <span></span>
                 <span></span>
             </button>

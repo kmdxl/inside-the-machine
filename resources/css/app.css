@@ -1526,3 +1526,133 @@ a:focus-visible {
         transition-duration: .01ms !important;
     }
 }
+
+
+/* Language selection */
+.language-switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    padding: 4px;
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+    background: var(--color-surface);
+}
+
+.language-switch form {
+    margin: 0;
+}
+
+.language-option {
+    display: block;
+    min-width: 38px;
+    min-height: 30px;
+    padding: 4px 9px;
+    border: 0;
+    border-radius: 999px;
+    color: var(--color-muted);
+    background: transparent;
+    font-size: .7rem;
+    font-weight: 650;
+    cursor: pointer;
+    transition: color 180ms ease, background 180ms ease;
+}
+
+.language-option:hover {
+    color: var(--color-text);
+}
+
+.language-option.is-active {
+    color: var(--color-bg);
+    background: var(--color-accent);
+}
+
+/* Arabic reading direction and typography */
+html[dir="rtl"] body {
+    font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+}
+
+html[dir="rtl"] .skip-link {
+    right: 12px;
+    left: auto;
+}
+
+html[dir="rtl"] .hero-chip-label--top {
+    right: 5%;
+    left: auto;
+}
+
+html[dir="rtl"] .hero-chip-label--bottom {
+    right: auto;
+    left: 5%;
+}
+
+html[dir="rtl"] .component-art__index {
+    right: auto;
+    left: 14px;
+}
+
+html[dir="rtl"] .catalog-toolbar i {
+    margin-right: 7px;
+    margin-left: 0;
+}
+
+html[dir="rtl"] .brand-caption,
+html[dir="rtl"] .eyebrow,
+html[dir="rtl"] .hero-footnote,
+html[dir="rtl"] .hero-visual__topline,
+html[dir="rtl"] .hero-visual__footer,
+html[dir="rtl"] .metric__label,
+html[dir="rtl"] .component-card__meta,
+html[dir="rtl"] .component-card__read,
+html[dir="rtl"] .closing-note__index,
+html[dir="rtl"] .catalog-toolbar,
+html[dir="rtl"] .catalog-footnote,
+html[dir="rtl"] .page-intro__aside,
+html[dir="rtl"] .detail-category,
+html[dir="rtl"] .reading-section__heading span,
+html[dir="rtl"] .spec-panel__header,
+html[dir="rtl"] .detail-endmark,
+html[dir="rtl"] .about-body__label,
+html[dir="rtl"] .about-principle > span,
+html[dir="rtl"] .footer-brand,
+html[dir="rtl"] .footer-top {
+    letter-spacing: normal;
+}
+
+html[dir="rtl"] .home-hero h1,
+html[dir="rtl"] .page-intro h1,
+html[dir="rtl"] .detail-intro h1,
+html[dir="rtl"] .section-heading h2,
+html[dir="rtl"] .closing-note h2,
+html[dir="rtl"] .about-body h2,
+html[dir="rtl"] .component-card h3 {
+    font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+    letter-spacing: normal;
+    line-height: 1.35;
+}
+
+html[dir="rtl"] .home-hero h1 span,
+html[dir="rtl"] .page-intro h1 em,
+html[dir="rtl"] .section-heading h2 em,
+html[dir="rtl"] .closing-note h2 em {
+    font-family: inherit;
+    font-style: normal;
+    letter-spacing: normal;
+}
+
+html[dir="rtl"] .language-switch {
+    direction: ltr;
+}
+
+@media (max-width: 760px) {
+    .language-switch {
+        justify-self: start;
+        margin-top: 12px;
+    }
+
+    html[dir="rtl"] .nav-link.is-active::after {
+        right: 4px;
+        left: auto;
+    }
+}

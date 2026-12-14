@@ -97,7 +97,7 @@ The seven-day release focuses on the catalog and detail experience. Authenticati
 3. Install PHP dependencies with `composer install`.
 4. Generate the local application key with `php artisan key:generate`.
 5. Run database migrations and seed the component entries with `php artisan migrate --seed`.
-6. Install frontend dependencies with `npm install`.
+6. Install frontend dependencies with `npm ci` (or `npm install` for the first setup).
 7. Start Vite with `npm run dev`, then serve the application with `php artisan serve`.
 
 For automated tests, PHPUnit is configured to use an isolated in-memory SQLite database. The local development database is not used by the test suite.

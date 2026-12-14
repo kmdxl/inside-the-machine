@@ -17,12 +17,6 @@ const readSavedTheme = () => {
 const setTheme = (theme, persist = false) => {
     root.dataset.theme = theme;
 
-    if (themeToggle) {
-        const nextTheme = theme === 'dark' ? 'light' : 'dark';
-        themeToggle.setAttribute('aria-label', 'Switch to ' + nextTheme + ' theme');
-        themeToggle.setAttribute('title', 'Switch to ' + nextTheme + ' theme');
-    }
-
     if (persist) {
         try {
             localStorage.setItem('itm-theme', theme);
@@ -48,18 +42,21 @@ const navToggle = document.querySelector('[data-nav-toggle]');
 const siteNav = document.querySelector('[data-site-nav]');
 
 if (navToggle && siteNav) {
+    const openLabel = navToggle.dataset.labelOpen || 'Open navigation';
+    const closeLabel = navToggle.dataset.labelClose || 'Close navigation';
+
     navToggle.addEventListener('click', () => {
         const isOpen = siteNav.classList.toggle('is-open');
 
         navToggle.setAttribute('aria-expanded', String(isOpen));
-        navToggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+        navToggle.setAttribute('aria-label', isOpen ? closeLabel : openLabel);
     });
 
     siteNav.querySelectorAll('a').forEach((link) => {
         link.addEventListener('click', () => {
             siteNav.classList.remove('is-open');
             navToggle.setAttribute('aria-expanded', 'false');
-            navToggle.setAttribute('aria-label', 'Open navigation');
+            navToggle.setAttribute('aria-label', openLabel);
         });
     });
 }
