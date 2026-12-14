@@ -1,31 +1,31 @@
 @extends('layouts.app')
 
-@section('title', 'Understand the anatomy of a computer')
-@section('meta_description', 'Explore the essential hardware inside a computer, from processing and memory to power, cooling, and storage.')
+@section('title', __('ui.home.title'))
+@section('meta_description', __('ui.home.meta'))
 
 @section('content')
     <div class="shell">
         <section class="home-hero">
             <div class="hero-copy">
-                <p class="eyebrow"><span class="eyebrow-line"></span> A FIELD GUIDE TO COMPUTER HARDWARE</p>
-                <h1>The anatomy of <span>a computer.</span></h1>
-                <p class="hero-lede">Every machine is a system of carefully connected parts. Learn what each component does, how it works, and why it matters.</p>
+                <p class="eyebrow"><span class="eyebrow-line"></span> {{ __('ui.home.eyebrow') }}</p>
+                <h1>{{ __('ui.home.heading_start') }} <span>{{ __('ui.home.heading_end') }}</span></h1>
+                <p class="hero-lede">{{ __('ui.home.lede') }}</p>
                 <div class="hero-actions">
-                    <a class="button button--primary" href="{{ route('components.index') }}">Explore the components <span aria-hidden="true">↗</span></a>
-                    <a class="text-link" href="{{ route('about') }}">About this field guide <span aria-hidden="true">→</span></a>
+                    <a class="button button--primary" href="{{ route('components.index') }}">{{ __('ui.home.explore') }} <span aria-hidden="true">↗</span></a>
+                    <a class="text-link" href="{{ route('about') }}">{{ __('ui.home.about_link') }} <span aria-hidden="true">→</span></a>
                 </div>
                 <div class="hero-footnote">
                     <span class="status-dot"></span>
-                    <span>BUILT FOR THE CURIOUS</span>
+                    <span>{{ __('ui.home.curious') }}</span>
                     <span class="hero-footnote__divider"></span>
-                    <span>EST. 001 / PC SYSTEMS</span>
+                    <span>{{ __('ui.home.systems') }}</span>
                 </div>
             </div>
 
-            <div class="hero-visual" aria-label="Abstract technical illustration of a computer processor and circuit board" role="img">
+            <div class="hero-visual" aria-label="{{ __('ui.home.overview') }}" role="img">
                 <div class="hero-visual__topline">
-                    <span>PLATE 001</span>
-                    <span>COMPUTER SYSTEM / OVERVIEW</span>
+                    <span>{{ __('ui.home.plate') }}</span>
+                    <span>{{ __('ui.home.overview') }}</span>
                 </div>
                 <div class="hero-circuit">
                     <span class="circuit-ring circuit-ring--outer"></span>
@@ -47,12 +47,12 @@
                             <circle cx="117" cy="50" r="2.5"/><circle cx="291" cy="39" r="2.5"/><circle cx="139" cy="279" r="2.5"/><circle cx="363" cy="234" r="2.5"/>
                         </g>
                     </svg>
-                    <div class="hero-chip-label hero-chip-label--top">CENTRAL PROCESSING UNIT <span>CPU / 01</span></div>
-                    <div class="hero-chip-label hero-chip-label--bottom">SIGNAL · POWER · DATA</div>
+                    <div class="hero-chip-label hero-chip-label--top">{{ __('ui.home.cpu') }} <span>CPU / 01</span></div>
+                    <div class="hero-chip-label hero-chip-label--bottom">{{ __('ui.home.signal') }}</div>
                 </div>
                 <div class="hero-visual__footer">
-                    <span>FIG. 01 — THE CORE</span>
-                    <span>31° / SYSTEMS INDEX</span>
+                    <span>{{ __('ui.home.figure') }}</span>
+                    <span>{{ __('ui.home.index') }}</span>
                 </div>
             </div>
         </section>
@@ -60,22 +60,22 @@
         <div class="metrics-strip">
             <div class="metric">
                 <span class="metric__value">{{ str_pad((string) $componentCount, 2, '0', STR_PAD_LEFT) }}</span>
-                <span class="metric__label">CORE COMPONENTS</span>
+                <span class="metric__label">{{ __('ui.home.metric_components') }}</span>
             </div>
             <div class="metric">
                 <span class="metric__value">01</span>
-                <span class="metric__label">CONNECTED SYSTEM</span>
+                <span class="metric__label">{{ __('ui.home.metric_connected') }}</span>
             </div>
-            <p class="metrics-note">A clear starting point for understanding the hardware that powers everyday computing.</p>
+            <p class="metrics-note">{{ __('ui.home.metric_note') }}</p>
         </div>
 
         <section class="section-block">
             <div class="section-heading">
                 <div>
-                    <p class="eyebrow"><span class="eyebrow-line"></span> THE BUILDING BLOCKS</p>
-                    <h2>Start with the <em>parts.</em></h2>
+                    <p class="eyebrow"><span class="eyebrow-line"></span> {{ __('ui.home.building') }}</p>
+                    <h2>{{ __('ui.home.heading_parts') }} <em>{{ __('ui.home.heading_emphasis') }}</em></h2>
                 </div>
-                <a class="text-link section-heading__link" href="{{ route('components.index') }}">View all components <span aria-hidden="true">↗</span></a>
+                <a class="text-link section-heading__link" href="{{ route('components.index') }}">{{ __('ui.home.view_all') }} <span aria-hidden="true">↗</span></a>
             </div>
 
             @if($featuredComponents->isNotEmpty())
@@ -86,19 +86,19 @@
                 </div>
             @else
                 <div class="empty-state">
-                    <p>No component entries are available yet.</p>
-                    <span>Run the component database seeder to populate the field guide.</span>
+                    <p>{{ __('ui.home.empty_title') }}</p>
+                    <span>{{ __('ui.home.empty_description') }}</span>
                 </div>
             @endif
         </section>
 
         <section class="closing-note">
-            <div class="closing-note__index">A BETTER WAY TO SEE THE MACHINE</div>
+            <div class="closing-note__index">{{ __('ui.home.closing_index') }}</div>
             <div>
-                <h2>Understand the part.<br><em>See the whole.</em></h2>
-                <p>Explore how processing, memory, storage, power, and cooling work together to make a computer function.</p>
+                <h2>{{ __('ui.home.closing_start') }}<br><em>{{ __('ui.home.closing_end') }}</em></h2>
+                <p>{{ __('ui.home.closing_text') }}</p>
             </div>
-            <a class="round-link" href="{{ route('components.index') }}" aria-label="Browse all components">↗</a>
+            <a class="round-link" href="{{ route('components.index') }}" aria-label="{{ __('ui.home.browse_aria') }}">↗</a>
         </section>
     </div>
 @endsection

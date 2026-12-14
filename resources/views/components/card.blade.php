@@ -4,16 +4,12 @@
 
         <div class="component-card__body">
             <div class="component-card__meta">
-                <span>{{ $component->category }}</span>
-                <span>NO. {{ $number ?? '01' }}</span>
+                <span>{{ $component->localizedCategory() }}</span>
+                <span>{{ __('ui.card.number') }} {{ $number ?? '01' }}</span>
             </div>
-            <h3>{{ $component->title }}</h3>
-            @php($summaryParts = explode('|', $component->summary, 2))
-            <p class="component-card__summary">{{ trim($summaryParts[0]) }}</p>
-            @if(isset($summaryParts[1]))
-                <p class="component-card__summary component-card__summary--ar" lang="ar" dir="rtl">{{ trim($summaryParts[1]) }}</p>
-            @endif
-            <span class="component-card__read">Explore component <span aria-hidden="true">↗</span></span>
+            <h3>{{ $component->localizedTitle() }}</h3>
+            <p class="component-card__summary" lang="{{ app()->getLocale() }}" dir="{{ app()->isLocale('ar') ? 'rtl' : 'ltr' }}">{{ $component->localizedSummary() }}</p>
+            <span class="component-card__read">{{ __('ui.card.explore') }} <span aria-hidden="true">↗</span></span>
         </div>
     </a>
 </article>

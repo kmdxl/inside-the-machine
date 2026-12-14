@@ -1,25 +1,25 @@
 @extends('layouts.app')
 
-@section('title', 'Explore the components')
-@section('meta_description', 'Browse the essential components of a personal computer and learn how each part contributes to the system.')
+@section('title', __('ui.catalog.title'))
+@section('meta_description', __('ui.catalog.meta'))
 
 @section('content')
     <div class="shell page-shell">
         <section class="page-intro page-intro--catalog">
             <div>
-                <p class="eyebrow"><span class="eyebrow-line"></span> THE COMPONENT INDEX / 001–008</p>
-                <h1>Know what is <em>inside.</em></h1>
-                <p class="page-lede">A component-by-component guide to the hardware that turns individual parts into a working computer.</p>
+                <p class="eyebrow"><span class="eyebrow-line"></span> {{ __('ui.catalog.eyebrow') }}</p>
+                <h1>{{ __('ui.catalog.heading_start') }} <em>{{ __('ui.catalog.heading_end') }}</em></h1>
+                <p class="page-lede">{{ __('ui.catalog.lede') }}</p>
             </div>
             <div class="page-intro__aside">
                 <span class="page-intro__count">{{ str_pad((string) $components->count(), 2, '0', STR_PAD_LEFT) }}</span>
-                <span>REFERENCE ENTRIES</span>
+                <span>{{ __('ui.catalog.reference_entries') }}</span>
             </div>
         </section>
 
         <div class="catalog-toolbar">
-            <span>ALL COMPONENTS</span>
-            <span>ORDERED BY SYSTEM LAYER <i></i></span>
+            <span>{{ __('ui.catalog.all') }}</span>
+            <span>{{ __('ui.catalog.order') }} <i></i></span>
         </div>
 
         @if($components->isNotEmpty())
@@ -30,14 +30,14 @@
             </div>
         @else
             <div class="empty-state">
-                <p>The component index is empty.</p>
-                <span>Run the component database seeder to add the initial reference entries.</span>
+                <p>{{ __('ui.catalog.empty_title') }}</p>
+                <span>{{ __('ui.catalog.empty_description') }}</span>
             </div>
         @endif
 
         <div class="catalog-footnote">
-            <span>END OF INDEX</span>
-            <span>MORE KNOWLEDGE / LESS GUESSWORK</span>
+            <span>{{ __('ui.catalog.end') }}</span>
+            <span>{{ __('ui.catalog.footnote') }}</span>
         </div>
     </div>
 @endsection
