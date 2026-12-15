@@ -4,7 +4,7 @@
 
 Inside the Machine explains the components that power a personal computer through a focused, image-led reference experience. The project is being developed as a seven-day university project and follows the PHP/Laravel concepts covered in the practical sessions.
 
-> Work in progress. The Laravel foundation and first Blade interface are implemented. The bilingual interface and RTL support are in place; final local Arabic verification and accessibility review remain.
+> Implementation status: The bilingual Laravel catalog and component detail experience are implemented. Local hardware photography, responsive layouts, persistent theme and language preferences, Arabic RTL support, and reduced-motion handling are in place. Automated functional tests and local manual checks for navigation, language persistence, theme persistence, mobile layout, keyboard use, reduced motion, and JavaScript console errors have passed. A complete screen-reader and Lighthouse accessibility audit remains outstanding.
 
 ## Project goals
 
@@ -37,6 +37,8 @@ The first release covers eight component categories:
 - Laravel Migrations and Eloquent ORM
 - Blade, HTML, CSS, and lightweight JavaScript
 - Vite
+- Motion for lightweight interface animations
+- Lenis for enhanced scrolling, with reduced-motion support
 
 ## Core experience
 
@@ -102,11 +104,19 @@ The seven-day release focuses on the catalog and detail experience. Authenticati
 - [x] Initial dark/light visual system and responsive layout
 - [x] English / Arabic translation catalogs and locale persistence
 - [x] Arabic RTL document and layout support
-- [x] Local English browser verification and responsive smoke test
-- [x] Local Arabic browser verification
-- [x] Source-level review of focus states, reduced motion, RTL direction, and core text contrast tokens
-- [ ] Final presentation refinement
-- [ ] Final functional and accessibility review
+- [x] Local English and Arabic browser verification
+- [x] Responsive checks on desktop and mobile layouts
+- [x] Local hardware photography and motion behavior verified
+- [x] Theme switching and saved appearance preference verified
+- [x] Language switching, RTL layout, and saved language preference verified
+- [x] Keyboard navigation and visible focus checks
+- [x] Reduced-motion behavior verified
+- [x] Core text contrast tokens reviewed
+- [x] Functional test suite: 13 tests and 73 assertions passing
+- [x] Local HTTP smoke test for application pages and all nine image assets
+- [x] PHP syntax, Composer validation, and platform requirement checks
+- [x] Composer and npm dependency security audits report no known advisories
+- [ ] Full screen-reader and Lighthouse accessibility audit
 
 ## Local development
 
