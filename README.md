@@ -102,7 +102,9 @@ The seven-day release focuses on the catalog and detail experience. Authenticati
 - [x] English / Arabic translation catalogs and locale persistence
 - [x] Arabic RTL document and layout support
 - [x] Local English browser verification and responsive smoke test
-- [ ] Local Arabic browser verification and final presentation refinement
+- [x] Local Arabic browser verification
+- [x] Source-level review of focus states, reduced motion, RTL direction, and core text contrast tokens
+- [ ] Final presentation refinement
 - [ ] Final functional and accessibility review
 
 ## Local development

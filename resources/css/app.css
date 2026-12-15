@@ -17,6 +17,7 @@
     --color-border: #30414c;
     --color-accent: #58c7d8;
     --color-accent-strong: #2a9fb5;
+    --color-accent-contrast: #07191d;
     --color-accent-soft: rgba(88, 199, 216, .12);
     --color-grid: rgba(154, 170, 180, .075);
     --shadow-panel: 0 24px 70px rgba(0, 0, 0, .2);
@@ -28,10 +29,11 @@
     --color-surface: #fffefa;
     --color-surface-raised: #e9e7df;
     --color-text: #18252d;
-    --color-muted: #65747c;
+    --color-muted: #5b6870;
     --color-border: #d8dcd7;
-    --color-accent: #087f91;
+    --color-accent: #006878;
     --color-accent-strong: #086d7d;
+    --color-accent-contrast: #fffefa;
     --color-accent-soft: rgba(8, 127, 145, .09);
     --color-grid: rgba(24, 37, 45, .07);
     --shadow-panel: 0 24px 70px rgba(24, 37, 45, .08);
@@ -347,8 +349,9 @@ a:focus-visible {
     transform: translateY(-2px);
 }
 
+
 .button--primary {
-    color: #07191d;
+    color: var(--color-accent-contrast);
     background: var(--color-accent);
 }
 

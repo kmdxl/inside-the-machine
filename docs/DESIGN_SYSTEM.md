@@ -20,6 +20,7 @@ The site should feel like a carefully art-directed hardware reference, not a gen
 | --color-border | #30414C | Dividers and outlines |
 | --color-accent | #58C7D8 | Links, focus, active states |
 | --color-accent-strong | #2A9FB5 | Strong accent actions |
+| --color-accent-contrast | #07191D | Text on accent-filled controls |
 
 ### Light theme
 
@@ -29,10 +30,11 @@ The site should feel like a carefully art-directed hardware reference, not a gen
 | --color-surface | #FFFEFA | Cards and navigation surfaces |
 | --color-surface-raised | #E9E7DF | Hovered or elevated surfaces |
 | --color-text | #18252D | Main text |
-| --color-muted | #65747C | Supporting text |
+| --color-muted | #5B6870 | Supporting text |
 | --color-border | #D8DCD7 | Dividers and outlines |
-| --color-accent | #087F91 | Links, focus, active states |
+| --color-accent | #006878 | Links, focus, active states |
 | --color-accent-strong | #086D7D | Strong accent actions |
+| --color-accent-contrast | #FFFEFA | Text on accent-filled controls |
 
 The accent color is functional, not decorative. Use it selectively for active states, links, focus indicators, and a small number of key details.
 
@@ -113,3 +115,8 @@ Motion should communicate hierarchy and state, not compete with content.
 - Use Arabic-capable system font fallbacks and avoid applying negative tracking or Latin-style letter spacing to Arabic headings and labels.
 - Keep mixed-script technical values readable with direction-aware rendering; preserve standard hardware acronyms such as CPU, GPU, RAM, SSD, and PCIe.
 - Translate interface copy, component titles, categories, and specification labels/values. Do not leave the main user journey partially localized.
+
+
+## Contrast review
+
+The normal-text color pairs in both themes are checked against the WCAG 2.2 AA contrast minimum of 4.5:1. The light-theme muted and accent colors were darkened slightly, and accent-filled controls use a dedicated high-contrast foreground token. This is a code-based token review, not a claim of full WCAG conformance for every rendered state or third-party user-agent combination.
