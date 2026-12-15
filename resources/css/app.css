@@ -242,7 +242,8 @@ a:focus-visible {
     height: 18px;
 }
 
-.theme-icon--sun {
+.theme-icon--sun,
+.theme-icon--moon {
     display: none;
 }
 
@@ -251,7 +252,7 @@ a:focus-visible {
 }
 
 :root[data-theme="light"] .theme-icon--moon {
-    display: none;
+    display: block;
 }
 
 .nav-toggle {
