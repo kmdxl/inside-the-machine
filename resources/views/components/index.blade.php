@@ -5,7 +5,7 @@
 
 @section('content')
     <div class="shell page-shell">
-        <section class="page-intro page-intro--catalog">
+        <section class="page-intro page-intro--catalog" data-reveal>
             <div>
                 <p class="eyebrow"><span class="eyebrow-line"></span> {{ __('ui.catalog.eyebrow') }}</p>
                 <h1>{{ __('ui.catalog.heading_start') }} <em>{{ __('ui.catalog.heading_end') }}</em></h1>
@@ -17,7 +17,7 @@
             </div>
         </section>
 
-        <div class="catalog-toolbar">
+        <div class="catalog-toolbar" data-reveal>
             <span>{{ __('ui.catalog.all') }}</span>
             <span>{{ __('ui.catalog.order') }} <i></i></span>
         </div>
@@ -35,7 +35,7 @@
             </div>
         @endif
 
-        <div class="catalog-footnote">
+        <div class="catalog-footnote" data-reveal>
             <span>{{ __('ui.catalog.end') }}</span>
             <span>{{ __('ui.catalog.footnote') }}</span>
         </div>

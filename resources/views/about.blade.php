@@ -5,7 +5,7 @@
 
 @section('content')
     <div class="shell page-shell">
-        <section class="page-intro about-intro">
+        <section class="page-intro about-intro" data-reveal>
             <div>
                 <p class="eyebrow"><span class="eyebrow-line"></span> {{ __('ui.about.eyebrow') }}</p>
                 <h1>{{ __('ui.about.heading_start') }} <em>{{ __('ui.about.heading_end') }}</em></h1>
@@ -17,7 +17,7 @@
             </div>
         </section>
 
-        <section class="about-body">
+        <section class="about-body" data-reveal>
             <div class="about-body__label">{{ __('ui.about.idea') }}</div>
             <div class="about-body__content">
                 <h2>{{ __('ui.about.statement') }}</h2>
@@ -26,7 +26,7 @@
             </div>
         </section>
 
-        <section class="about-principles">
+        <section class="about-principles" data-reveal>
             <div class="about-principle">
                 <span>{{ __('ui.about.clarity_label') }}</span>
                 <h3>{{ __('ui.about.clarity_title') }}</h3>
@@ -44,7 +44,7 @@
             </div>
         </section>
 
-        <section class="about-bottom">
+        <section class="about-bottom" data-reveal>
             <p class="eyebrow"><span class="eyebrow-line"></span> {{ __('ui.about.bottom_label') }}</p>
             <a class="button button--primary" href="{{ route('components.index') }}">{{ __('ui.about.browse') }} <span aria-hidden="true">↗</span></a>
         </section>

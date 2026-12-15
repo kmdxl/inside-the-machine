@@ -1,4 +1,4 @@
-<article class="component-card">
+<article class="component-card" data-reveal>
     <a class="component-card__link" href="{{ route('components.show', $component->id) }}">
         @include('components.visual', ['component' => $component, 'number' => $number ?? '01'])
 

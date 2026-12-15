@@ -6,7 +6,7 @@
 @section('content')
     <div class="shell">
         <section class="home-hero">
-            <div class="hero-copy">
+            <div class="hero-copy" data-reveal>
                 <p class="eyebrow"><span class="eyebrow-line"></span> {{ __('ui.home.eyebrow') }}</p>
                 <h1>{{ __('ui.home.heading_start') }} <span>{{ __('ui.home.heading_end') }}</span></h1>
                 <p class="hero-lede">{{ __('ui.home.lede') }}</p>
@@ -22,8 +22,11 @@
                 </div>
             </div>
 
-            <div class="hero-visual" aria-label="{{ __('ui.home.overview') }}" role="img">
-                <div class="hero-visual__topline">
+            <div class="hero-visual" data-reveal aria-label="{{ __('ui.home.overview') }}" role="img">
+                @if(is_file(public_path('images/components/hero.jpg')))
+                <img class="hero-visual__photo" src="{{ asset('images/components/hero.jpg') }}" alt="" width="1600" height="1000" loading="eager" fetchpriority="high" decoding="async">
+            @endif
+            <div class="hero-visual__topline">
                     <span>{{ __('ui.home.plate') }}</span>
                     <span>{{ __('ui.home.overview') }}</span>
                 </div>
@@ -57,7 +60,7 @@
             </div>
         </section>
 
-        <div class="metrics-strip">
+        <div class="metrics-strip" data-reveal>
             <div class="metric">
                 <span class="metric__value">{{ str_pad((string) $componentCount, 2, '0', STR_PAD_LEFT) }}</span>
                 <span class="metric__label">{{ __('ui.home.metric_components') }}</span>
@@ -69,7 +72,7 @@
             <p class="metrics-note">{{ __('ui.home.metric_note') }}</p>
         </div>
 
-        <section class="section-block">
+        <section class="section-block" data-reveal>
             <div class="section-heading">
                 <div>
                     <p class="eyebrow"><span class="eyebrow-line"></span> {{ __('ui.home.building') }}</p>
@@ -92,7 +95,7 @@
             @endif
         </section>
 
-        <section class="closing-note">
+        <section class="closing-note" data-reveal>
             <div class="closing-note__index">{{ __('ui.home.closing_index') }}</div>
             <div>
                 <h2>{{ __('ui.home.closing_start') }}<br><em>{{ __('ui.home.closing_end') }}</em></h2>

@@ -49,7 +49,8 @@ The first release covers eight component categories:
 - Arabic document language, right-to-left layout, and Arabic-aware typography.
 - Localized component titles, categories, summaries, explanations, and technical specifications.
 - Dark / light theme toggle with saved preference and system-theme detection on first visit.
-- Motion that respects the user's reduced-motion preference.
+- Cinematic local hardware photography with optimized image assets.
+- Motion reveals, Lenis-enhanced scrolling, and neon-accented component imagery; all motion respects reduced-motion preferences.
 
 ## Visual direction
 
@@ -57,7 +58,7 @@ The first release covers eight component categories:
 
 The visual identity is based on graphite and midnight surfaces, restrained electric-cyan accents, precise typography, generous spacing, and technical annotation. The light theme uses an equally considered ivory and charcoal palette rather than simply inverting the dark theme.
 
-The current interface uses original inline technical illustrations as local, dependency-free visual placeholders. Selected component photography can be introduced later as optimized local assets with suitable licensing.
+Component illustrations remain as resilient fallbacks. Optimized local photography is stored under `public/images/components`, so image display does not rely on a third-party CDN at runtime. Source and photographer credits are recorded in `docs/ASSET_CREDITS.md`.
 
 The design should avoid generic dashboard patterns, repetitive card grids, gratuitous gradients, excessive glass effects, and motion without a clear purpose.
 

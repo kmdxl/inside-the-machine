@@ -1,8 +1,14 @@
 import './bootstrap';
 
+import Lenis from 'lenis';
+import 'lenis/dist/lenis.css';
+import { animate } from 'motion/mini';
+import { inView } from 'motion';
+
 const root = document.documentElement;
 const themeToggle = document.querySelector('[data-theme-toggle]');
 const themePreference = window.matchMedia('(prefers-color-scheme: dark)');
+const reducedMotionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 const readSavedTheme = () => {
     try {
@@ -60,3 +66,74 @@ if (navToggle && siteNav) {
         });
     });
 }
+
+// Keep motion enhancements optional and fully disabled for reduced-motion users.
+let lenis = null;
+let stopRevealObserver = null;
+
+const startMotionEnhancements = () => {
+    if (reducedMotionPreference.matches) {
+        root.classList.remove('has-motion');
+        return;
+    }
+
+    root.classList.add('has-motion');
+
+    if (!lenis) {
+        lenis = new Lenis({
+            autoRaf: true,
+            anchors: true,
+        });
+    }
+
+    if (!stopRevealObserver) {
+        stopRevealObserver = inView(
+            '[data-reveal]',
+            (element) => {
+                animate(
+                    element,
+                    {
+                        opacity: [0, 1],
+                        y: [20, 0],
+                    },
+                    {
+                        duration: 0.68,
+                        ease: [0.22, 1, 0.36, 1],
+                    },
+                );
+            },
+            {
+                amount: 0.12,
+                margin: '0px 0px -36px 0px',
+            },
+        );
+    }
+};
+
+const stopMotionEnhancements = () => {
+    root.classList.remove('has-motion');
+
+    if (stopRevealObserver) {
+        stopRevealObserver();
+        stopRevealObserver = null;
+    }
+
+    if (lenis) {
+        lenis.destroy();
+        lenis = null;
+    }
+
+    document.querySelectorAll('[data-reveal]').forEach((element) => {
+        element.style.removeProperty('opacity');
+        element.style.removeProperty('transform');
+    });
+};
+
+startMotionEnhancements();
+reducedMotionPreference.addEventListener('change', (event) => {
+    if (event.matches) {
+        stopMotionEnhancements();
+    } else {
+        startMotionEnhancements();
+    }
+});

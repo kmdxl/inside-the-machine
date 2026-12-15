@@ -13,7 +13,7 @@
             <span aria-current="page">{{ $component->localizedCategory() }}</span>
         </nav>
 
-        <section class="detail-intro">
+        <section class="detail-intro" data-reveal>
             <div class="detail-intro__copy">
                 <p class="eyebrow"><span class="eyebrow-line"></span> {{ __('ui.detail.eyebrow') }} / {{ str_pad((string) $component->id, 2, '0', STR_PAD_LEFT) }}</p>
                 <p class="detail-category">{{ $component->localizedCategory() }}</p>
@@ -25,7 +25,7 @@
             </div>
         </section>
 
-        <div class="detail-grid">
+        <div class="detail-grid" data-reveal>
             <div class="detail-reading">
                 <section class="reading-section" lang="{{ app()->getLocale() }}" dir="{{ app()->isLocale('ar') ? 'rtl' : 'ltr' }}">
                     <div class="reading-section__heading">
@@ -58,7 +58,7 @@
             </aside>
         </div>
 
-        <div class="detail-endmark">
+        <div class="detail-endmark" data-reveal>
             <span>{{ __('ui.detail.end') }}</span>
             <a href="{{ route('components.index') }}">{{ __('ui.detail.continue') }} <span aria-hidden="true">↗</span></a>
         </div>
