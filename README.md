@@ -8,12 +8,6 @@
   <img src="https://img.shields.io/badge/Interface-English%20%2B%20Arabic-0D9488?style=flat-square" alt="English and Arabic interface" />
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/Laravel-12-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel 12" />
-  <img src="https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.2 or newer" />
-  <img src="https://img.shields.io/badge/Database-MySQL%20%2F%20MariaDB-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL or MariaDB" />
-  <img src="https://img.shields.io/badge/Interface-English%20%2B%20Arabic-0D9488?style=flat-square" alt="English and Arabic interface" />
-</p>
 
 **A bilingual computer hardware encyclopedia built with Laravel.**
 
