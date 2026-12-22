@@ -4,7 +4,13 @@
 
 Inside the Machine explains the components that power a personal computer through a focused, image-led reference experience. The project is being developed as a seven-day university project and follows the PHP/Laravel concepts covered in the practical sessions.
 
-> Work in progress. The repository currently contains the project baseline and documentation; the Laravel application will be added in the next implementation stage.
+> Work in progress. The repository's default branch contains the project baseline and documentation.
+
+## Current implementation
+
+The runnable bilingual Laravel application is currently maintained on the [feature/laravel-foundation branch](https://github.com/kmdxl/inside-the-machine/tree/feature/laravel-foundation). That branch contains the implemented catalog, localized detail pages, theme and language preferences, local hardware photography, and the current functional-test record.
+
+The default main branch remains the project documentation baseline until the implementation branch is reviewed and merged.
 
 ## Project goals
 
