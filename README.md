@@ -11,7 +11,13 @@
 
 Inside the Machine explains the components that power a personal computer through a focused, image-led reference experience. Its Laravel implementation applies the PHP and web-development concepts covered in the course through a complete, localized catalog experience.
 
-> Implementation status: The bilingual Laravel catalog and component detail experience are implemented. Local hardware photography, responsive layouts, persistent theme and language preferences, Arabic RTL support, and reduced-motion handling are in place. Automated functional tests and local manual checks for navigation, language persistence, theme persistence, mobile layout, keyboard use, reduced motion, and JavaScript console errors have passed. A complete screen-reader and Lighthouse accessibility audit remains outstanding.
+> Work in progress. The repository's default branch contains the project baseline and documentation.
+
+## Current implementation
+
+The runnable bilingual Laravel application is currently maintained on the [feature/laravel-foundation branch](https://github.com/kmdxl/inside-the-machine/tree/feature/laravel-foundation). That branch contains the implemented catalog, localized detail pages, theme and language preferences, local hardware photography, and the current functional-test record.
+
+The default main branch remains the project documentation baseline until the implementation branch is reviewed and merged.
 
 ## Project goals
 
