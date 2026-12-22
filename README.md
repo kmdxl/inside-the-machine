@@ -1,8 +1,15 @@
 # Inside the Machine
 
+<p>
+  <img src="https://img.shields.io/badge/Laravel-12-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel 12" />
+  <img src="https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.2 or newer" />
+  <img src="https://img.shields.io/badge/Database-MySQL%20%2F%20MariaDB-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL or MariaDB" />
+  <img src="https://img.shields.io/badge/Interface-English%20%2B%20Arabic-0D9488?style=flat-square" alt="English and Arabic interface" />
+</p>
+
 **A bilingual computer hardware encyclopedia built with Laravel.**
 
-Inside the Machine explains the components that power a personal computer through a focused, image-led reference experience. The project is being developed as a seven-day university project and follows the PHP/Laravel concepts covered in the practical sessions.
+Inside the Machine explains the components that power a personal computer through a focused, image-led reference experience. Its Laravel implementation applies the PHP and web-development concepts covered in the course through a complete, localized catalog experience.
 
 > Implementation status: The bilingual Laravel catalog and component detail experience are implemented. Local hardware photography, responsive layouts, persistent theme and language preferences, Arabic RTL support, and reduced-motion handling are in place. Automated functional tests and local manual checks for navigation, language persistence, theme persistence, mobile layout, keyboard use, reduced motion, and JavaScript console errors have passed. A complete screen-reader and Lighthouse accessibility audit remains outstanding.
 
