@@ -1,25 +1,22 @@
 # Inside the Machine
 
 <p>
-  <a href="https://github.com/kmdxl/inside-the-machine/actions/workflows/ci.yml"><img src="https://github.com/kmdxl/inside-the-machine/actions/workflows/ci.yml/badge.svg?branch=feature/laravel-foundation" alt="CI status" /></a>
+  <a href="https://github.com/kmdxl/inside-the-machine/actions/workflows/ci.yml"><img src="https://github.com/kmdxl/inside-the-machine/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI status" /></a>
   <img src="https://img.shields.io/badge/Laravel-12-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel 12" />
   <img src="https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.2 or newer" />
   <img src="https://img.shields.io/badge/Database-MySQL%20%2F%20MariaDB-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL or MariaDB" />
   <img src="https://img.shields.io/badge/Interface-English%20%2B%20Arabic-0D9488?style=flat-square" alt="English and Arabic interface" />
 </p>
 
-
 **A bilingual computer hardware encyclopedia built with Laravel.**
 
 Inside the Machine explains the components that power a personal computer through a focused, image-led reference experience. Its Laravel implementation applies the PHP and web-development concepts covered in the course through a complete, localized catalog experience.
 
-> Work in progress. The repository's default branch contains the project baseline and documentation.
+> Initial implementation delivered. The full screen-reader and Lighthouse accessibility audit remains outstanding and is tracked in [Issue #2](https://github.com/kmdxl/inside-the-machine/issues/2).
 
 ## Current implementation
 
-The runnable bilingual Laravel application is currently maintained on the [feature/laravel-foundation branch](https://github.com/kmdxl/inside-the-machine/tree/feature/laravel-foundation). That branch contains the implemented catalog, localized detail pages, theme and language preferences, local hardware photography, and the current functional-test record.
-
-The default main branch remains the project documentation baseline until the implementation branch is reviewed and merged.
+The complete runnable bilingual Laravel application is available on the default `main` branch. It includes the localized component catalog and detail pages, persistent theme and language preferences, local hardware photography, and the automated verification suite. The [feature/laravel-foundation branch](https://github.com/kmdxl/inside-the-machine/tree/feature/laravel-foundation) preserves the implementation history; new development should branch from `main`.
 
 ## Project goals
 
@@ -105,7 +102,7 @@ The design should avoid generic dashboard patterns, repetitive card grids, gratu
 
 ## Delivery boundaries
 
-The seven-day release focuses on the catalog and detail experience. Authentication, payments, a full admin dashboard, advanced comparison tools, and external APIs are outside the initial scope unless the course brief later requires them.
+The initial release focuses on the catalog and detail experience. Authentication, payments, a full admin dashboard, advanced comparison tools, and external APIs are outside the initial scope unless the course brief later requires them.
 
 ## Development status
 
@@ -131,7 +128,7 @@ The seven-day release focuses on the catalog and detail experience. Authenticati
 - [x] Local HTTP smoke test for application pages and all nine image assets
 - [x] PHP syntax, Composer validation, and platform requirement checks
 - [x] Composer and npm dependency security audits report no known advisories
-- [ ] Full screen-reader and Lighthouse accessibility audit
+- [ ] Full screen-reader and Lighthouse accessibility audit ([Issue #2](https://github.com/kmdxl/inside-the-machine/issues/2))
 
 ## Local development
 
